@@ -1,0 +1,14 @@
+{
+  "hashtags": [
+    "#nifty50",
+    "#sensex",
+    "#intraday",
+    "#banknifty"
+  ],
+  "min_tweets": 2000,
+  "max_scrolls_per_hashtag": 800,
+  "headless": true,
+  "concurrency": 3,
+  "output_dir": "data",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+}
